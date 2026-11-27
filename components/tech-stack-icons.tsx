@@ -86,6 +86,30 @@ const TECH_STACK: TechItem[] = [
 		description: "Relational data & high-dimensional vector embeddings for AI",
 		icon: <Database className="size-5 text-emerald-400" />,
 	},
+	{
+		name: "C#",
+		category: "Software Solutions",
+		level: "Core",
+		description:
+			"Object-oriented programming language for building modern, scalable applications",
+		icon: (
+			<svg className="size-5" viewBox="0 0 24 24" fill="currentColor">
+				<path d="M12 2.25 2.5 7.12v9.76L12 21.75l9.5-4.87V7.12L12 2.25zm0 2.15 7.4 3.79v7.62L12 19.6l-7.4-3.79V8.19L12 4.4zM10.5 9.2a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 2.8-1.65l-1.3-.75a1.7 1.7 0 1 1 0-1.6l1.3-.75a3.2 3.2 0 0 0-2.8-1.65zm6.1-.7-.9.5.5.9-1.2.7-.5-.9-.9.5-.7-1.2.9-.5-.5-.9 1.2-.7.5.9.9-.5.7 1.2z" />
+			</svg>
+		),
+	},
+	{
+		name: "ASP.NET Core",
+		category: "Software Solutions",
+		level: "Used",
+		description:
+			"Cross-platform web framework for building high-performance web applications and RESTful APIs",
+		icon: (
+			<svg className="size-5" viewBox="0 0 24 24" fill="currentColor">
+				<path d="M12 1.5 2.5 6.25v11.5L12 22.5l9.5-4.75V6.25L12 1.5zm0 2.1 7.4 3.7v8.9L12 19.9l-7.4-3.7V7.3L12 3.6zm0 2.3a6.1 6.1 0 1 0 0 12.2 6.1 6.1 0 0 0 0-12.2zm0 2a4.1 4.1 0 1 1 0 8.2 4.1 4.1 0 0 1 0-8.2zm-.8 1.5v5.2l4-2.6-4-2.6z" />
+			</svg>
+		),
+	},
 
 	// Tools
 	{
